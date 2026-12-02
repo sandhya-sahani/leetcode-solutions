@@ -4,11 +4,13 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0268-missing-number) |
 ## Math
 |  |
