@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0053-maximum-subarray) |
+| [0073-set-matrix-zeroes](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0268-missing-number](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
@@ -14,6 +15,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0001-two-sum) |
+| [0073-set-matrix-zeroes](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0268-missing-number](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0268-missing-number) |
 ## Math
 |  |
@@ -57,4 +59,8 @@
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+## Matrix
+|  |
+| ------- |
+| [0073-set-matrix-zeroes](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
