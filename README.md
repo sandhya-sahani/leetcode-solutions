@@ -45,6 +45,7 @@
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
+| [0876-middle-of-the-linked-list](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
@@ -63,6 +64,7 @@
 | ------- |
 | [0015-3sum](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0018-4sum) |
+| [0876-middle-of-the-linked-list](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Simulation
 |  |
