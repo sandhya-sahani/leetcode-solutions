@@ -21,6 +21,7 @@
 | [0001-two-sum](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0268-missing-number](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0268-missing-number) |
 ## Math
 |  |
@@ -47,6 +48,7 @@
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
@@ -69,6 +71,7 @@
 | [0015-3sum](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0018-4sum) |
 | [0141-linked-list-cycle](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Simulation
@@ -85,4 +88,5 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/sandhya-sahani/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
